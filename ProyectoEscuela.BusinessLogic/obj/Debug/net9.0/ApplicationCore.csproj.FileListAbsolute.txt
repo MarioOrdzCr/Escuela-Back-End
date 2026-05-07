@@ -1,0 +1,12 @@
+C:\VisualStudio\ProyectoEscuela.BusinessLogic\bin\Debug\net9.0\ApplicationCore.deps.json
+C:\VisualStudio\ProyectoEscuela.BusinessLogic\bin\Debug\net9.0\ApplicationCore.dll
+C:\VisualStudio\ProyectoEscuela.BusinessLogic\bin\Debug\net9.0\ApplicationCore.pdb
+C:\VisualStudio\ProyectoEscuela.BusinessLogic\obj\Debug\net9.0\ApplicationCore.csproj.AssemblyReference.cache
+C:\VisualStudio\ProyectoEscuela.BusinessLogic\obj\Debug\net9.0\ApplicationCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\VisualStudio\ProyectoEscuela.BusinessLogic\obj\Debug\net9.0\ApplicationCore.AssemblyInfoInputs.cache
+C:\VisualStudio\ProyectoEscuela.BusinessLogic\obj\Debug\net9.0\ApplicationCore.AssemblyInfo.cs
+C:\VisualStudio\ProyectoEscuela.BusinessLogic\obj\Debug\net9.0\ApplicationCore.csproj.CoreCompileInputs.cache
+C:\VisualStudio\ProyectoEscuela.BusinessLogic\obj\Debug\net9.0\ApplicationCore.dll
+C:\VisualStudio\ProyectoEscuela.BusinessLogic\obj\Debug\net9.0\refint\ApplicationCore.dll
+C:\VisualStudio\ProyectoEscuela.BusinessLogic\obj\Debug\net9.0\ApplicationCore.pdb
+C:\VisualStudio\ProyectoEscuela.BusinessLogic\obj\Debug\net9.0\ref\ApplicationCore.dll

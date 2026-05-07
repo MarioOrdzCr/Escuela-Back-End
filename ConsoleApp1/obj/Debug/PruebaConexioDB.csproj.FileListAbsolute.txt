@@ -1,0 +1,8 @@
+C:\VisualStudio\ConsoleApp1\bin\Debug\PruebaConexioDB.pdb
+C:\VisualStudio\ConsoleApp1\obj\Debug\PruebaConexioDB.csproj.AssemblyReference.cache
+C:\VisualStudio\ConsoleApp1\obj\Debug\PruebaConexioDB.csproj.CoreCompileInputs.cache
+C:\VisualStudio\ConsoleApp1\obj\Debug\PruebaConexioDB.pdb
+C:\VisualStudio\ConsoleApp1\bin\Debug\PruebaConexioDB.exe.config
+C:\VisualStudio\ConsoleApp1\bin\Debug\PruebaConexioDB.exe
+C:\VisualStudio\ConsoleApp1\obj\Debug\PruebaConexioDB.csproj.SuggestedBindingRedirects.cache
+C:\VisualStudio\ConsoleApp1\obj\Debug\PruebaConexioDB.exe

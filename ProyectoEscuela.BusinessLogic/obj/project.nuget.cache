@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "GO8BLKHAQt4=",
+  "success": true,
+  "projectFilePath": "C:\\VisualStudio\\ProyectoEscuela.BusinessLogic\\ApplicationCore.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\buran\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.3\\microsoft.extensions.dependencyinjection.abstractions.10.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
